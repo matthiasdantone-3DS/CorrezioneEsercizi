@@ -1,0 +1,2 @@
+/* knowledge.js */
+(function(global){'use strict';global.CE=global.CE||{};global.CE.KB={quantities:{},laws:{},lookupQuantity:function(){return null;},lawsFor:function(){return [];}};})(typeof window!=='undefined'?window:globalThis);
