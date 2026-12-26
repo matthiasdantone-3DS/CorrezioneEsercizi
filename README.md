@@ -1,13 +1,21 @@
-# CorrezioneEsercizi
+# Correzione Esercizi — Matematica e Fisica
 
-App web statica (HTML/CSS/JS puro) per controllare esercizi di matematica e fisica prima della consegna.
+App web statica per controllare gli esercizi di matematica e fisica prima della consegna.
 
-- Inserisci i passaggi uno per riga.
-- Il motore verifica l'uguaglianza dei due lati con valori numerici di prova, la coerenza tra passaggi, le regole algebriche e le unità di misura.
-- Segnala l'errore con riga e tipo (calcolo, segno, semplificazione, unità, formula usata male).
-- 12 esercizi pronti (6 matematica + 6 fisica), ciascuno con un errore nascosto.
-- Spiegazione finale passo per passo + checklist "cosa controllare prima di consegnare".
+## Come usare
 
-Nessun account e nessuna chiave nel codice del browser. Pubblicato su GitHub Pages.
+1. Apri il sito.
+2. Scrivi i passaggi uno per riga, con `=` tra due espressioni uguali.
+3. Premi **Controlla**.
+4. Leggi l'errore (riga, tipo, cosa doveva venire, perché), la spiegazione passo per passo, la risposta e la checklist finale.
 
-Autore: Matthias Dantone — 3° anno IT, Istituto Buonarroti (Trento).
+Foto: puoi caricarne una come riferimento, ma la scrittura a mano non viene letta in modo affidabile: trascrivi i passaggi a mano.
+
+## Contenuto
+
+- `index.html`, `css/styles.css`, `js/*.js`: app (nessuna dipendenza, nessun account, nessuna chiave).
+- 12 esercizi pronti (6 matematica, 6 fisica), ognuno con un errore nascosto.
+
+## Pubblicazione
+
+GitHub Pages su branch `main`. Nessun backend.
