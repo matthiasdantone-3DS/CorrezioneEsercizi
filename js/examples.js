@@ -4,6 +4,7 @@
   const CE = (global.CE = global.CE || {});
 
   CE.EXAMPLES = [
+    // ===== MATEMATICA =====
     {
       id: 'm1', subject: 'Matematica', topic: 'Equazioni', title: 'Equazione lineare',
       text: ['2x + 3 = 11', '2x = 11 + 3', '2x = 14', 'x = 7'].join('\n')
@@ -28,6 +29,7 @@
       id: 'm6', subject: 'Matematica', topic: 'Proporzioni', title: 'Proporzione',
       text: ['x/4 = 9/6', '6x = 36', 'x = 5'].join('\n')
     },
+    // ===== FISICA =====
     {
       id: 'f1', subject: 'Fisica', topic: 'Velocità', title: 'Velocità',
       text: ['v = s / t', 'v = 150 m / 3 s', 'v = 50 m/s²'].join('\n')
